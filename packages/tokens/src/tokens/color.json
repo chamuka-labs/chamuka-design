@@ -1,76 +1,96 @@
 {
   "color": {
     "$type": "color",
-    "$description": "Daybreak primitive colours. Screen sRGB.",
-    "ember": {
-      "$value": "#E24E1B",
-      "$description": "Master primary. DrawIt accent. Not body text on paper."
+    "$description": "Chamuka primitive colours. Screen sRGB.",
+    "blue": {
+      "$value": "#00ADEE",
+      "$description": "Brand blue. Primary fills with black text. Not small text on light."
     },
-    "gold": {
-      "$value": "#E6B422",
-      "$description": "Horizon bar and highlights. Never a product accent."
+    "green": {
+      "$value": "#22FF37",
+      "$description": "Brand green. Highlights and the base of the mark. Not text on light."
     },
-    "slate": {
-      "$value": "#2B4C7E",
-      "$description": "Horizon rule, FormIt accent, info."
-    },
-    "paper": {
-      "$value": "#FFF8F1",
-      "$description": "Morning paper — default light background."
-    },
-    "mist": {
-      "$value": "#F3EBE0",
-      "$description": "Subtle surfaces and chips."
+    "black": {
+      "$value": "#000000",
+      "$description": "Brand black. Text on blue and green, and the mono logo."
     },
     "ink": {
-      "$value": "#17141C",
-      "$description": "Text and mono lockups."
+      "$value": "#231F20",
+      "$description": "Charcoal. The dark ground, and text on light."
+    },
+    "paper": {
+      "$value": "#F9F9F9",
+      "$description": "Light ground, and text on dark."
+    },
+    "mist": {
+      "$value": "#ECECEC",
+      "$description": "Subtle surfaces and chips."
     },
     "muted": {
-      "$value": "#6B645C",
-      "$description": "Secondary text. AA on paper."
+      "$value": "#575756",
+      "$description": "Secondary text. AA on paper (6.87:1)."
+    },
+    "blue-deep": {
+      "$value": "#006A94",
+      "$description": "Brand blue darkened for links and small text on light (5.72:1)."
+    },
+    "green-deep": {
+      "$value": "#0A7A18",
+      "$description": "Brand green darkened for small text on light (5.24:1)."
     },
     "success": {
-      "$value": "#1F8A5B",
-      "$description": "Success. AA large on paper only."
+      "$value": "{color.green-deep}",
+      "$description": "Success. AA on paper."
     },
     "warning": {
-      "$value": "#E0A100",
-      "$description": "Warning. Use on ink, not paper."
+      "$value": "#FFB020",
+      "$description": "Warning. Use as a fill with ink text."
     },
     "danger": {
-      "$value": "#C5362B",
-      "$description": "Danger / error. AA on paper."
+      "$value": "#C8141E",
+      "$description": "Danger / error. AA on paper (5.58:1)."
     },
     "info": {
-      "$value": "#2B4C7E",
-      "$description": "Info — same as slate."
+      "$value": "{color.blue-deep}",
+      "$description": "Info. Same as blue-deep."
     },
-    "play": {
-      "$value": "#D9487A",
-      "$description": "Coral — playful-but-adult products (Play is an example)."
+    "white": {
+      "$value": "#FFFFFF"
     },
-    "forest": {
-      "$value": "#2F6B4F",
-      "$description": "Forest — calm green products (Waypoint is an example)."
-    },
-    "mineral": {
-      "$value": "#1F7A6B",
-      "$description": "Mineral — infra / platform tools (Vmette is an example)."
-    },
-    "white": { "$value": "#FFFFFF" },
     "neutral": {
-      "50": { "$value": "#FBF7F2" },
-      "100": { "$value": "#F3EBE0" },
-      "200": { "$value": "#E6D9C8" },
-      "300": { "$value": "#D0C0AA" },
-      "400": { "$value": "#B3A28A" },
-      "500": { "$value": "#8F8170" },
-      "600": { "$value": "#6B645C" },
-      "700": { "$value": "#524C46" },
-      "800": { "$value": "#3A3531" },
-      "900": { "$value": "#241F1C" },
-      "950": { "$value": "#17141C" }
+      "50": {
+        "$value": "#F9F9F9"
+      },
+      "100": {
+        "$value": "#ECECEC"
+      },
+      "200": {
+        "$value": "#DADADA"
+      },
+      "300": {
+        "$value": "#C4C2C2"
+      },
+      "400": {
+        "$value": "#A5A1A2"
+      },
+      "500": {
+        "$value": "#7D7879"
+      },
+      "600": {
+        "$value": "#575756"
+      },
+      "700": {
+        "$value": "#454041"
+      },
+      "800": {
+        "$value": "#332E2F"
+      },
+      "900": {
+        "$value": "#231F20"
+      },
+      "950": {
+        "$value": "#121011"
+      }
     }
   }
 }

@@ -2,11 +2,11 @@ import { Meta } from "@storybook/blocks";
 
 <Meta title="Introduction" />
 
-# Daybreak design system
+# Chamuka design system
 
 **Chamuka Labs is an applied AI lab: we ship AI-native products, put research into practice, and build tools for AI agents.**
 
-Daybreak is brand infrastructure for [Chamuka Labs](https://chamuka.ai) — not a product. **DrawIt**, FormIt, Play, Waypoint, Vmette and others are experiments or infrastructure, not launched products. DrawIt is an experiment under agent and human interaction. This Storybook is the UI/UX source for that system. Logo masters, print files, and Python generators live in `/brand`. Digital templates live in `/templates`.
+This is brand infrastructure for [Chamuka Labs](https://chamuka.ai), not a product. **DrawIt**, FormIt, Play, Waypoint, Vmette and others are experiments or infrastructure, not launched products. DrawIt is an experiment under agent and human interaction. This Storybook is the UI/UX source for that system. Logo masters, patterns, print files, and the Python generator live in `/brand`. Digital templates live in `/templates`.
 
 **Audience:** business teams. **Feel:** playful, warm, African-rooted — not toy-like. **Voice:** founder-led, short, specific, slightly dry. **“From thoughts to form”** is DrawIt’s line only.
 
@@ -16,7 +16,7 @@ Daybreak is brand infrastructure for [Chamuka Labs](https://chamuka.ai) — not 
 |---|---|
 | `@chamuka/tokens` | DTCG tokens → CSS variables, Tailwind v3 preset, Tailwind v4 `@theme`, TS |
 | `@chamuka/ui` | React 19 components (Tailwind + UI SDK) |
-| `@chamuka/icons` | Daybreak mark, lockups, product marks |
+| `@chamuka/icons` | Mark, lockups, app icons |
 
 Consuming apps (DrawIt and other lab surfaces) are Next.js + React 19 + Tailwind v3 or v4 with shadcn-style CSS variables. Import `tokens.css` + `theme.css`, `@source` `@chamuka/ui` (or import the compiled `styles.css` fallback), then wrap with `ThemeProvider`. Interactive components wrap UI SDK; presentational ones are plain Tailwind.
 

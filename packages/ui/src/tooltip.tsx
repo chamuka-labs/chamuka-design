@@ -66,7 +66,7 @@ export function TooltipContent({
     <UiTooltipContent
       sideOffset={6}
       className={cn(
-        "z-tooltip overflow-hidden rounded-md bg-ink px-3 py-1.5 text-xs text-paper shadow-md",
+        "z-tooltip overflow-hidden rounded-md bg-foreground px-3 py-1.5 text-xs text-background shadow-md",
         className,
       )}
       {...props}

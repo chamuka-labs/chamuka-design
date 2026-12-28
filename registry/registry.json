@@ -31,7 +31,7 @@
       "name": "button",
       "type": "registry:ui",
       "title": "Button",
-      "description": "Primary action control. Ember fill; 16px default so ember-on-paper meets AA large.",
+      "description": "Primary action control. Brand blue fill with black text (8.21:1).",
       "files": [
         {
           "path": "packages/ui/src/button.tsx",
@@ -67,7 +67,7 @@
       "name": "link",
       "type": "registry:ui",
       "title": "Link",
-      "description": "Text link in primary (ember).",
+      "description": "Text link in accent: deep blue on light, brand blue on dark.",
       "files": [
         {
           "path": "packages/ui/src/link.tsx",
@@ -119,7 +119,7 @@
       "name": "checkbox",
       "type": "registry:ui",
       "title": "Checkbox",
-      "description": "Boolean choice with a Daybreak check indicator.",
+      "description": "Boolean choice with a check indicator.",
       "files": [
         {
           "path": "packages/ui/src/checkbox.tsx",

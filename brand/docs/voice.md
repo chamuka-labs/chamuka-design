@@ -2,7 +2,7 @@
 
 **Chamuka Labs is an applied AI lab: we ship AI-native products, put research into practice, and build tools for AI agents.**
 
-Daybreak (this pack) is brand infrastructure, not a product. **Audience:** business teams. **Feel:** playful, warm, African-rooted — not toy-like.
+This pack is brand infrastructure, not a product. **Audience:** business teams. **Feel:** playful, warm, African-rooted — not toy-like.
 
 Lab copy is founder-led, short, specific, slightly dry: a tinkerer speaking for the lab.
 
@@ -28,12 +28,12 @@ Lead with the lab, then name the outputs. DrawIt, FormIt, Waypoint and the rest 
 
 - **DrawIt** is an experiment under agent and human interaction. A canvas you and the model both edit.
 - **FormIt, Play, Waypoint, Vmette** and others are experiments or infrastructure, not launched products.
-- **Daybreak** is brand infrastructure, not a product.
+- **The design system** is brand infrastructure, not a product.
 
 ## Visuals
 
 - Lab / org surfaces: the master lockup.
-- DrawIt surfaces: Chamuka + DrawIt, ember `#E24E1B`.
+- DrawIt surfaces: Chamuka + DrawIt.
 
 ## Do not claim
 
@@ -41,8 +41,8 @@ Lead with the lab, then name the outputs. DrawIt, FormIt, Waypoint and the rest 
 - Invented customers, logos, testimonials, or metrics (no “60fps”, no “90% faster”).
 - That every experiment is a launched product.
 - That other chamuka-labs repos or products are already open source. This repository being Apache 2.0 is fine to state.
-- **“From thoughts to form”** anywhere but DrawIt. Never as a line for Chamuka Labs, Daybreak, FormIt, or org chrome.
-- Other taglines for the lab or for Daybreak.
+- **“From thoughts to form”** anywhere but DrawIt. Never as a line for Chamuka Labs, FormIt, or org chrome.
+- Other taglines for the lab. Two campaign lines came with the brand and may be used on posters, stickers and social posts: **“Tech for us”** and **“Connecting Communities”**. They are campaign lines, not the lab’s description, so they do not go under a lockup or into a README.
 
 ## Principles
 

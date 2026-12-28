@@ -13,19 +13,19 @@ The following are marks of Chamuka Labs (and are not licensed for others to use 
 - DrawIt
 - FormIt
 - Play
-- Daybreak logos, lockups, wordmarks, and product marks in `/brand` and `@chamuka/icons`
+- The Chamuka mark, lockups, wordmark, and product marks in `/brand` and `@chamuka/icons`
 
 ## What you may do
 
-- Refer to Chamuka Labs, Daybreak, DrawIt, FormIt, or Play by name when describing this project, a fork’s origin, or compatibility (“based on Chamuka Daybreak”).
+- Refer to Chamuka Labs, DrawIt, FormIt, or Play by name when describing this project, a fork’s origin, or compatibility (“based on the Chamuka design system”).
 - Keep the marks in unmodified copies of this repository, including documentation that explains the brand system.
 
 ## What you must not do
 
-- Use the names or Daybreak logos as the brand for another product, company, or fork.
+- Use the names or Chamuka logos as the brand for another product, company, or fork.
 - Imply that Chamuka Labs endorses, sponsors, or is affiliated with your project.
-- Ship a public fork under the Chamuka, Chamuka Labs, DrawIt, FormIt, Play, or Daybreak names.
+- Ship a public fork under the Chamuka, Chamuka Labs, DrawIt, FormIt, or Play names.
 
-**Forks must rebrand.** Choose your own product name, and replace the Daybreak mark, lockups, and wordmark before you publish.
+**Forks must rebrand.** Choose your own product name, and replace the Chamuka mark, lockups, and wordmark before you publish.
 
 Questions: name@chamuka.ai (placeholder).

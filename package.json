@@ -17,6 +17,7 @@
     "format:check": "prettier --check .",
     "changeset": "changeset",
     "generate:agent": "tsx scripts/generate-agent-artifacts.ts",
+    "sync:tokens": "cp packages/tokens/dist/tokens.css brand/tokens.css",
     "release": "changeset publish"
   },
   "devDependencies": {

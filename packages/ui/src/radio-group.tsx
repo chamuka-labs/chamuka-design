@@ -54,7 +54,7 @@ export function RadioGroupItem({ className, value, disabled, id, ...props }: Rad
       disabled={disabled}
       className={cn(
         "aspect-square size-4 rounded-full border border-input bg-background",
-        "data-checked:border-primary",
+        "data-checked:border-accent",
         "motion-reduce:transition-none",
         focusRing,
         disabledControl,
@@ -63,7 +63,7 @@ export function RadioGroupItem({ className, value, disabled, id, ...props }: Rad
       {...props}
     >
       <RadioIndicator className="flex items-center justify-center">
-        <span className="size-2 rounded-full bg-primary" />
+        <span className="size-2 rounded-full bg-accent" />
       </RadioIndicator>
     </Radio>
   );

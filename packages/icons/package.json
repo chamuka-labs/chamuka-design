@@ -2,7 +2,7 @@
   "name": "@chamuka/icons",
   "version": "0.1.0",
   "type": "module",
-  "description": "Daybreak mark, lockups, and product marks as React components.",
+  "description": "Chamuka mark, lockups, and product marks as React components.",
   "license": "Apache-2.0",
   "homepage": "https://github.com/chamuka-labs/chamuka-design/tree/main/packages/icons",
   "repository": {

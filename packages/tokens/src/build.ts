@@ -154,22 +154,22 @@ function emitTokensCss(byPath: Map<string, FlatToken>): string {
   const t = (path: string) => byPath.get(path);
 
   const core = [
-    "ember",
-    "gold",
-    "slate",
+    "blue",
+    "green",
+    "black",
+    "white",
+    "ink",
     "paper",
     "mist",
-    "ink",
     "muted",
+    "blue-deep",
+    "green-deep",
   ] as const;
   const semantic = [
     "success",
     "warning",
     "danger",
     "info",
-    "play",
-    "forest",
-    "mineral",
   ] as const;
   const neutrals = [
     "50",
@@ -205,13 +205,6 @@ function emitTokensCss(byPath: Map<string, FlatToken>): string {
     "input",
     "ring",
   ] as const;
-  const accents = [
-    "accent-drawit",
-    "accent-formit",
-    "accent-play",
-    "accent-forest",
-    "accent-mineral",
-  ] as const;
   const dark = light;
 
   const coreLines = core.map(
@@ -226,9 +219,6 @@ function emitTokensCss(byPath: Map<string, FlatToken>): string {
   const lightLines = light.map(
     (name) =>
       `  --${name}: ${v(`semantic.light.${name}`)};${comment(t(`semantic.light.${name}`))}`,
-  );
-  const accentLines = accents.map(
-    (name) => `  --${name}: ${v(`semantic.light.${name}`)};`,
   );
   const darkLines = dark.map(
     (name) =>
@@ -277,10 +267,10 @@ function emitTokensCss(byPath: Map<string, FlatToken>): string {
     return `  --color-${name}: ${v(path)};`;
   });
 
-  return `/* Chamuka Daybreak — design tokens
+  return `/* Chamuka design tokens
    Generated from DTCG JSON in packages/tokens/src/tokens.
-   Screen values are authored in sRGB. Print equivalents: see brand/print/README.md
-   and brand/colors.json (CMYK method and Pantone nearest-match notes).
+   Screen values are authored in sRGB. Print values: see brand/print/README.md
+   and brand/colors.json.
 */
 
 :root {
@@ -295,7 +285,6 @@ ${neutralLines.join("\n")}
 
   /* Light theme (default) — shadcn-style */
 ${lightLines.join("\n")}
-${accentLines.join("\n")}
 
   /* Typography, space, radius, motion, z-index */
 ${extraRoot.join("\n")}
@@ -331,20 +320,20 @@ function emitThemeCss(byPath: Map<string, FlatToken>): string {
   };
 
   const primitives = [
-    "ember",
-    "gold",
-    "slate",
+    "blue",
+    "green",
+    "black",
+    "white",
+    "ink",
     "paper",
     "mist",
-    "ink",
     "muted",
+    "blue-deep",
+    "green-deep",
     "success",
     "warning",
     "danger",
     "info",
-    "play",
-    "forest",
-    "mineral",
   ];
   const neutrals = [
     "50",
@@ -382,6 +371,10 @@ function emitThemeCss(byPath: Map<string, FlatToken>): string {
   const colorLines = [
     ...primitives.map((name) => `  --color-${name}: ${v(`color.${name}`)};`),
     ...neutrals.map((step) => `  --color-neutral-${step}: ${v(`color.neutral.${step}`)};`),
+  ];
+  // `inline` keeps var(--primary) inside each utility. Without it Tailwind resolves the
+  // variables once on :root, and a nested .dark element keeps the light colours.
+  const inlineLines = [
     ...semantic.map((name) => `  --color-${name}: var(--${name});`),
     `  --color-muted: var(--muted-bg);`,
     `  --color-muted-foreground: var(--muted-foreground);`,
@@ -432,7 +425,16 @@ ${colorLines.join("\n")}
   --duration-base: ${v("motion.duration.base")};
   --duration-slow: ${v("motion.duration.slow")};
 }
+
+/* Theme colours: resolved where they are used, so .dark works on any element */
+@theme inline {
+${inlineLines.join("\n")}
+}
 `;
+}
+
+function camel(name: string): string {
+  return name.replace(/-([a-z])/g, (_, c: string) => c.toUpperCase());
 }
 
 function jsLiteral(value: unknown): string {
@@ -450,22 +452,21 @@ function emitTs(byPath: Map<string, FlatToken>): string {
   };
 
   const colorEntries = [
-    "ember",
-    "gold",
-    "slate",
+    "blue",
+    "green",
+    "black",
+    "white",
+    "ink",
     "paper",
     "mist",
-    "ink",
     "muted",
+    "blue-deep",
+    "green-deep",
     "success",
     "warning",
     "danger",
     "info",
-    "play",
-    "forest",
-    "mineral",
-    "white",
-  ].map((name) => `    ${name}: ${jsLiteral(resolved(`color.${name}`))},`);
+  ].map((name) => `    ${camel(name)}: ${jsLiteral(resolved(`color.${name}`))},`);
 
   const neutralEntries = [
     "50",
@@ -532,14 +533,6 @@ function emitTs(byPath: Map<string, FlatToken>): string {
       )
       .join("\n");
 
-  const accentBlock = [
-    `      drawit: ${jsLiteral(resolved("semantic.light.accent-drawit"))},`,
-    `      formit: ${jsLiteral(resolved("semantic.light.accent-formit"))},`,
-    `      play: ${jsLiteral(resolved("semantic.light.accent-play"))},`,
-    `      forest: ${jsLiteral(resolved("semantic.light.accent-forest"))},`,
-    `      mineral: ${jsLiteral(resolved("semantic.light.accent-mineral"))},`,
-  ].join("\n");
-
   return `/* Generated from DTCG JSON. Do not edit. */
 export const color = {
 ${colorEntries.join("\n")}
@@ -551,9 +544,6 @@ ${neutralEntries.join("\n")}
 export const semantic = {
     light: {
 ${themeBlock("light")}
-      productAccent: {
-${accentBlock}
-      },
     },
     dark: {
 ${themeBlock("dark")}

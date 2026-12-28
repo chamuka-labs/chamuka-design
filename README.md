@@ -1,13 +1,15 @@
-# Chamuka Daybreak
+# Chamuka design system
 
 [![CI](https://github.com/chamuka-labs/chamuka-design/actions/workflows/ci.yml/badge.svg)](https://github.com/chamuka-labs/chamuka-design/actions/workflows/ci.yml)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
-Daybreak, the Chamuka Labs design system: tokens, React components, brand assets.
+The Chamuka Labs design system: tokens, React components, brand assets.
+
+<img src="templates/png/readme-banner.png" alt="Chamuka" width="1280">
 
 **Chamuka Labs is an applied AI lab: we ship AI-native products, put research into practice, and build tools for AI agents.**
 
-Daybreak is brand infrastructure for [Chamuka Labs](https://chamuka.ai): tokens, components, and marks, not a product. **DrawIt**, FormIt, Play, Waypoint, Vmette and others are experiments or infrastructure, not launched products. DrawIt is an experiment under agent and human interaction (a canvas you and the model both edit).
+This is brand infrastructure for [Chamuka Labs](https://chamuka.ai): tokens, components, and marks, not a product. **DrawIt**, FormIt, Play, Waypoint, Vmette and others are experiments or infrastructure, not launched products. DrawIt is an experiment under agent and human interaction (a canvas you and the model both edit).
 
 This repository is public. Clone it, open issues, and send pull requests. See [CONTRIBUTING.md](./CONTRIBUTING.md).
 
@@ -32,9 +34,9 @@ Storybook (component and token docs) runs at http://localhost:6006.
 |---|---|
 | [`@chamuka/tokens`](./packages/tokens) | DTCG JSON → CSS variables, Tailwind v4 `@theme`, v3 preset |
 | [`@chamuka/ui`](./packages/ui) | React 19 components (Tailwind look, [UI SDK](https://github.com/vercel-labs/ui) behaviour) |
-| [`@chamuka/icons`](./packages/icons) | Daybreak mark and lockups as React |
+| [`@chamuka/icons`](./packages/icons) | Mark, lockups and app icons as React |
 
-Also in this repo: [`/brand`](./brand) (logo masters, print, voice), [`/templates`](./templates) (GitHub, OG, slides, email), [`apps/docs`](./apps/docs) (Storybook).
+Also in this repo: [`/brand`](./brand) (logo masters, patterns, print, voice), [`/templates`](./templates) (GitHub, OG, slides, email), [`apps/docs`](./apps/docs) (Storybook).
 
 Agents working in other apps: start at [`AGENTS.md`](./AGENTS.md) and [`llms.txt`](./llms.txt). Machine-readable inventory: [`manifest.json`](./manifest.json). shadcn registry: [`registry/`](./registry).
 
@@ -66,7 +68,7 @@ npx shadcn@latest add https://raw.githubusercontent.com/chamuka-labs/chamuka-des
 
 `tokens.css` defines `:root` and `.dark, [data-theme="dark"]`. `theme.css` maps them onto Tailwind v4 `@theme` so `bg-primary` and `text-muted-foreground` work. If you cannot scan the package, `@import "@chamuka/ui/styles.css"` instead of `@source`.
 
-Core `--muted` is Daybreak muted ink. The muted *surface* is `--muted-bg`.
+Core `--muted` is the muted text colour. The muted *surface* is `--muted-bg`.
 
 ### Tailwind v3
 
@@ -114,12 +116,11 @@ Interactive components (Dialog, Select, Tabs, …) wrap UI SDK 0.1.0-beta.2. Pre
 ## Brand regeneration
 
 ```bash
-python brand/scripts/_build.py
-python brand/scripts/_templates.py
-python brand/scripts/_surfaces.py
+pip install fonttools brotli uharfbuzz cairosvg
+python brand/scripts/build.py
 ```
 
-If the palette changes, update both the Python `PALETTE` and `packages/tokens/src/tokens`.
+It reads its colours from `packages/tokens/src/tokens`, so there is one palette. After a colour change, also run `pnpm build && pnpm sync:tokens`.
 
 ## Contributing
 
@@ -133,7 +134,7 @@ Report vulnerabilities to [security@chamuka.ai](mailto:security@chamuka.ai). See
 
 Code, tokens, components, and templates are **[Apache License 2.0](./LICENSE)** (copyright Chamuka Labs).
 
-The Chamuka, Chamuka Labs, DrawIt, FormIt, and Play names and the Daybreak logos are **not** licensed for others to use as their own brand or to imply endorsement. Others may use them to refer to the projects. **Forks must rebrand.** See [`TRADEMARKS.md`](./TRADEMARKS.md).
+The Chamuka, Chamuka Labs, DrawIt, FormIt, and Play names and the Chamuka logos are **not** licensed for others to use as their own brand or to imply endorsement. Others may use them to refer to the projects. **Forks must rebrand.** See [`TRADEMARKS.md`](./TRADEMARKS.md).
 
 ---
 

@@ -1,4 +1,4 @@
-# Chamuka Daybreak
+# Chamuka design system
 
 > Brand infrastructure for Chamuka Labs, an applied AI lab. Tokens, React components, and logo icons for Next.js + React 19 + Tailwind apps. Not a product. Audience: business teams. Feel: playful, warm, African-rooted — not toy-like.
 
@@ -6,7 +6,7 @@ Chamuka Labs is an applied AI lab: we ship AI-native products, put research into
 
 DrawIt, FormIt, Play, Waypoint, Vmette and others are experiments or infrastructure, not launched products. DrawIt is an experiment under agent and human interaction (a canvas you and the model both edit). “From thoughts to form” is DrawIt’s line only — never the lab’s. Voice: founder-led, short, specific, slightly dry.
 
-The GitHub repository is https://github.com/chamuka-labs/chamuka-design (formerly chamuka-branding). Apache-2.0 code; names and Daybreak marks are trademarks — see TRADEMARKS.md.
+The GitHub repository is https://github.com/chamuka-labs/chamuka-design (formerly chamuka-branding). Apache-2.0 code; names and marks are trademarks — see TRADEMARKS.md.
 
 ## Docs
 
@@ -24,7 +24,7 @@ The GitHub repository is https://github.com/chamuka-labs/chamuka-design (formerl
 
 - `@chamuka/tokens` — DTCG JSON → CSS variables, Tailwind v4 `@theme`, v3 preset
 - `@chamuka/ui` — React 19 components (Tailwind look, UI SDK behaviour)
-- `@chamuka/icons` — Daybreak mark and lockups
+- `@chamuka/icons` — Mark, lockups and app icons
 
 Install from GitHub Packages (`npm.pkg.github.com`), scope `@chamuka`. Copy `.npmrc.example`. Public npm can come later.
 

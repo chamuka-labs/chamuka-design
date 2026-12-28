@@ -1,6 +1,6 @@
 {
   "name": "chamuka-design",
-  "brand": "Daybreak",
+  "brand": "Chamuka",
   "repository": "https://github.com/chamuka-labs/chamuka-design",
   "packages": [
     "@chamuka/tokens",
@@ -25,7 +25,7 @@
         "from": "@chamuka/ui"
       },
       "file": "packages/ui/src/button.tsx",
-      "description": "Primary action control. Ember fill; 16px default so ember-on-paper meets AA large.",
+      "description": "Primary action control. Brand blue fill with black text (8.21:1).",
       "behaviour": "plain",
       "behaviourReason": "Presentational. Uses Radix Slot only for asChild.",
       "variants": {
@@ -47,7 +47,7 @@
         ]
       },
       "props": [],
-      "a11y": "Focus-visible ring. Disabled is pointer-events-none + opacity. Ember labels stay at 14px minimum, medium weight.",
+      "a11y": "Focus-visible ring. Disabled is pointer-events-none + opacity. Labels are black on blue, never white.",
       "example": "<Button>Save</Button>",
       "registry": "https://raw.githubusercontent.com/chamuka-labs/chamuka-design/main/registry/button.json"
     },
@@ -80,7 +80,7 @@
         "from": "@chamuka/ui"
       },
       "file": "packages/ui/src/link.tsx",
-      "description": "Text link in primary (ember).",
+      "description": "Text link in accent: deep blue on light, brand blue on dark.",
       "behaviour": "plain",
       "behaviourReason": "Presentational.",
       "variants": {},
@@ -159,7 +159,7 @@
         "from": "@chamuka/ui"
       },
       "file": "packages/ui/src/checkbox.tsx",
-      "description": "Boolean choice with a Daybreak check indicator.",
+      "description": "Boolean choice with a check indicator.",
       "behaviour": "ui-sdk",
       "behaviourReason": "Keyboard, mixed state, and form input come from @ui-sdk/react/checkbox.",
       "variants": {},
@@ -665,88 +665,82 @@
   ],
   "tokens": [
     {
-      "path": "color.ember",
-      "cssVar": "--ember",
-      "value": "#E24E1B",
-      "description": "Master primary. DrawIt accent. Not body text on paper."
+      "path": "color.blue",
+      "cssVar": "--blue",
+      "value": "#00ADEE",
+      "description": "Brand blue. Primary fills with black text. Not small text on light."
     },
     {
-      "path": "color.gold",
-      "cssVar": "--gold",
-      "value": "#E6B422",
-      "description": "Horizon bar and highlights. Never a product accent."
+      "path": "color.green",
+      "cssVar": "--green",
+      "value": "#22FF37",
+      "description": "Brand green. Highlights and the base of the mark. Not text on light."
     },
     {
-      "path": "color.slate",
-      "cssVar": "--slate",
-      "value": "#2B4C7E",
-      "description": "Horizon rule, FormIt accent, info."
-    },
-    {
-      "path": "color.paper",
-      "cssVar": "--paper",
-      "value": "#FFF8F1",
-      "description": "Morning paper — default light background."
-    },
-    {
-      "path": "color.mist",
-      "cssVar": "--mist",
-      "value": "#F3EBE0",
-      "description": "Subtle surfaces and chips."
+      "path": "color.black",
+      "cssVar": "--black",
+      "value": "#000000",
+      "description": "Brand black. Text on blue and green, and the mono logo."
     },
     {
       "path": "color.ink",
       "cssVar": "--ink",
-      "value": "#17141C",
-      "description": "Text and mono lockups."
+      "value": "#231F20",
+      "description": "Charcoal. The dark ground, and text on light."
+    },
+    {
+      "path": "color.paper",
+      "cssVar": "--paper",
+      "value": "#F9F9F9",
+      "description": "Light ground, and text on dark."
+    },
+    {
+      "path": "color.mist",
+      "cssVar": "--mist",
+      "value": "#ECECEC",
+      "description": "Subtle surfaces and chips."
     },
     {
       "path": "color.muted",
       "cssVar": "--muted",
-      "value": "#6B645C",
-      "description": "Secondary text. AA on paper."
+      "value": "#575756",
+      "description": "Secondary text. AA on paper (6.87:1)."
+    },
+    {
+      "path": "color.blue-deep",
+      "cssVar": "--blue-deep",
+      "value": "#006A94",
+      "description": "Brand blue darkened for links and small text on light (5.72:1)."
+    },
+    {
+      "path": "color.green-deep",
+      "cssVar": "--green-deep",
+      "value": "#0A7A18",
+      "description": "Brand green darkened for small text on light (5.24:1)."
     },
     {
       "path": "color.success",
       "cssVar": "--success",
-      "value": "#1F8A5B",
-      "description": "Success. AA large on paper only."
+      "value": "{color.green-deep}",
+      "description": "Success. AA on paper."
     },
     {
       "path": "color.warning",
       "cssVar": "--warning",
-      "value": "#E0A100",
-      "description": "Warning. Use on ink, not paper."
+      "value": "#FFB020",
+      "description": "Warning. Use as a fill with ink text."
     },
     {
       "path": "color.danger",
       "cssVar": "--danger",
-      "value": "#C5362B",
-      "description": "Danger / error. AA on paper."
+      "value": "#C8141E",
+      "description": "Danger / error. AA on paper (5.58:1)."
     },
     {
       "path": "color.info",
       "cssVar": "--info",
-      "value": "#2B4C7E",
-      "description": "Info — same as slate."
-    },
-    {
-      "path": "color.play",
-      "cssVar": "--play",
-      "value": "#D9487A",
-      "description": "Coral — playful-but-adult products (Play is an example)."
-    },
-    {
-      "path": "color.forest",
-      "cssVar": "--forest",
-      "value": "#2F6B4F",
-      "description": "Forest — calm green products (Waypoint is an example)."
-    },
-    {
-      "path": "color.mineral",
-      "cssVar": "--mineral",
-      "value": "#1F7A6B",
-      "description": "Mineral — infra / platform tools (Vmette is an example)."
+      "value": "{color.blue-deep}",
+      "description": "Info. Same as blue-deep."
     },
     {
       "path": "color.white",
@@ -756,57 +750,57 @@
     {
       "path": "color.neutral.50",
       "cssVar": "--neutral-50",
-      "value": "#FBF7F2"
+      "value": "#F9F9F9"
     },
     {
       "path": "color.neutral.100",
       "cssVar": "--neutral-100",
-      "value": "#F3EBE0"
+      "value": "#ECECEC"
     },
     {
       "path": "color.neutral.200",
       "cssVar": "--neutral-200",
-      "value": "#E6D9C8"
+      "value": "#DADADA"
     },
     {
       "path": "color.neutral.300",
       "cssVar": "--neutral-300",
-      "value": "#D0C0AA"
+      "value": "#C4C2C2"
     },
     {
       "path": "color.neutral.400",
       "cssVar": "--neutral-400",
-      "value": "#B3A28A"
+      "value": "#A5A1A2"
     },
     {
       "path": "color.neutral.500",
       "cssVar": "--neutral-500",
-      "value": "#8F8170"
+      "value": "#7D7879"
     },
     {
       "path": "color.neutral.600",
       "cssVar": "--neutral-600",
-      "value": "#6B645C"
+      "value": "#575756"
     },
     {
       "path": "color.neutral.700",
       "cssVar": "--neutral-700",
-      "value": "#524C46"
+      "value": "#454041"
     },
     {
       "path": "color.neutral.800",
       "cssVar": "--neutral-800",
-      "value": "#3A3531"
+      "value": "#332E2F"
     },
     {
       "path": "color.neutral.900",
       "cssVar": "--neutral-900",
-      "value": "#241F1C"
+      "value": "#231F20"
     },
     {
       "path": "color.neutral.950",
       "cssVar": "--neutral-950",
-      "value": "#17141C"
+      "value": "#121011"
     },
     {
       "path": "motion.duration.fast",
@@ -887,7 +881,7 @@
     {
       "path": "semantic.light.card",
       "cssVar": "--card",
-      "value": "{color.paper}"
+      "value": "{color.white}"
     },
     {
       "path": "semantic.light.card-foreground",
@@ -897,7 +891,7 @@
     {
       "path": "semantic.light.popover",
       "cssVar": "--popover",
-      "value": "#FFFFFF"
+      "value": "{color.white}"
     },
     {
       "path": "semantic.light.popover-foreground",
@@ -907,13 +901,13 @@
     {
       "path": "semantic.light.primary",
       "cssVar": "--primary",
-      "value": "{color.ember}"
+      "value": "{color.blue}"
     },
     {
       "path": "semantic.light.primary-foreground",
       "cssVar": "--primary-foreground",
-      "value": "#FFFFFF",
-      "description": "Large UI only; ember fails WCAG AA for small text on paper (3.74:1)."
+      "value": "{color.black}",
+      "description": "Black on brand blue is 8.21:1. White on blue fails (2.56:1)."
     },
     {
       "path": "semantic.light.secondary",
@@ -938,12 +932,13 @@
     {
       "path": "semantic.light.accent",
       "cssVar": "--accent",
-      "value": "{color.slate}"
+      "value": "{color.blue-deep}",
+      "description": "Links, selected and highlighted states on light."
     },
     {
       "path": "semantic.light.accent-foreground",
       "cssVar": "--accent-foreground",
-      "value": "{color.paper}"
+      "value": "{color.white}"
     },
     {
       "path": "semantic.light.destructive",
@@ -953,159 +948,134 @@
     {
       "path": "semantic.light.destructive-foreground",
       "cssVar": "--destructive-foreground",
-      "value": "#FFFFFF"
+      "value": "{color.white}"
     },
     {
       "path": "semantic.light.border",
       "cssVar": "--border",
-      "value": "#E6D9C8"
+      "value": "#DADADA"
     },
     {
       "path": "semantic.light.input",
       "cssVar": "--input",
-      "value": "#E6D9C8"
+      "value": "#C4C2C2"
     },
     {
       "path": "semantic.light.ring",
       "cssVar": "--ring",
-      "value": "{color.ember}"
-    },
-    {
-      "path": "semantic.light.accent-drawit",
-      "cssVar": "--accent-drawit",
-      "value": "{color.ember}"
-    },
-    {
-      "path": "semantic.light.accent-formit",
-      "cssVar": "--accent-formit",
-      "value": "{color.slate}"
-    },
-    {
-      "path": "semantic.light.accent-play",
-      "cssVar": "--accent-play",
-      "value": "{color.play}"
-    },
-    {
-      "path": "semantic.light.accent-forest",
-      "cssVar": "--accent-forest",
-      "value": "{color.forest}"
-    },
-    {
-      "path": "semantic.light.accent-mineral",
-      "cssVar": "--accent-mineral",
-      "value": "{color.mineral}"
+      "value": "{color.blue-deep}"
     },
     {
       "path": "semantic.dark.background",
       "cssVar": "--background",
-      "value": "#17141C"
+      "value": "{color.ink}"
     },
     {
       "path": "semantic.dark.foreground",
       "cssVar": "--foreground",
-      "value": "#FFF8F1"
+      "value": "{color.paper}"
     },
     {
       "path": "semantic.dark.card",
       "cssVar": "--card",
-      "value": "#241F1C"
+      "value": "#121011",
+      "description": "Panels sit darker than the ground, like the black tiles in the brand pattern."
     },
     {
       "path": "semantic.dark.card-foreground",
       "cssVar": "--card-foreground",
-      "value": "#FFF8F1"
+      "value": "{color.paper}"
     },
     {
       "path": "semantic.dark.popover",
       "cssVar": "--popover",
-      "value": "#241F1C"
+      "value": "#332E2F"
     },
     {
       "path": "semantic.dark.popover-foreground",
       "cssVar": "--popover-foreground",
-      "value": "#FFF8F1"
+      "value": "{color.paper}"
     },
     {
       "path": "semantic.dark.primary",
       "cssVar": "--primary",
-      "value": "#F06A3A",
-      "description": "Slightly lifted ember so filled buttons hold contrast on ink."
+      "value": "{color.blue}"
     },
     {
       "path": "semantic.dark.primary-foreground",
       "cssVar": "--primary-foreground",
-      "value": "#17141C"
+      "value": "{color.black}"
     },
     {
       "path": "semantic.dark.secondary",
       "cssVar": "--secondary",
-      "value": "#3A3531"
+      "value": "#332E2F"
     },
     {
       "path": "semantic.dark.secondary-foreground",
       "cssVar": "--secondary-foreground",
-      "value": "#FFF8F1"
+      "value": "{color.paper}"
     },
     {
       "path": "semantic.dark.muted-bg",
       "cssVar": "--muted-bg",
-      "value": "#241F1C"
+      "value": "#332E2F"
     },
     {
       "path": "semantic.dark.muted-foreground",
       "cssVar": "--muted-foreground",
-      "value": "#A39484"
+      "value": "#B8B4B5"
     },
     {
       "path": "semantic.dark.accent",
       "cssVar": "--accent",
-      "value": "#7FA0D4",
-      "description": "Lifted slate for text/links on ink; fills may still use #2B4C7E."
+      "value": "{color.blue}",
+      "description": "Brand blue passes AA as text on charcoal (6.37:1)."
     },
     {
       "path": "semantic.dark.accent-foreground",
       "cssVar": "--accent-foreground",
-      "value": "#17141C"
+      "value": "{color.black}"
     },
     {
       "path": "semantic.dark.destructive",
       "cssVar": "--destructive",
-      "value": "#E0564A"
+      "value": "#FF6B6B"
     },
     {
       "path": "semantic.dark.destructive-foreground",
       "cssVar": "--destructive-foreground",
-      "value": "#17141C"
+      "value": "{color.black}"
     },
     {
       "path": "semantic.dark.border",
       "cssVar": "--border",
-      "value": "#3A3531"
+      "value": "#454041"
     },
     {
       "path": "semantic.dark.input",
       "cssVar": "--input",
-      "value": "#3A3531"
+      "value": "#575354"
     },
     {
       "path": "semantic.dark.ring",
       "cssVar": "--ring",
-      "value": "#F06A3A"
+      "value": "{color.blue}"
     },
     {
       "path": "shadow.sm",
       "cssVar": "--shadow-sm",
-      "value": "0 1px 2px rgb(23 20 28 / 0.06)"
+      "value": "0 1px 2px rgb(35 31 32 / 0.08)"
     },
     {
       "path": "shadow.md",
       "cssVar": "--shadow-md",
-      "value": "0 8px 20px rgb(23 20 28 / 0.08)"
+      "value": "0 8px 20px rgb(35 31 32 / 0.12)"
     },
     {
       "path": "shadow.lg",
       "cssVar": "--shadow-lg",
-      "value": "0 18px 40px rgb(23 20 28 / 0.12)"
+      "value": "0 18px 40px rgb(35 31 32 / 0.18)"
     },
     {
       "path": "spacing.0",
@@ -1176,7 +1146,7 @@
       "path": "font.display",
       "cssVar": "--font-display",
       "value": [
-        "Sora",
+        "Clear Sans",
         "ui-sans-serif",
         "system-ui",
         "sans-serif"
@@ -1186,7 +1156,7 @@
       "path": "font.sans",
       "cssVar": "--font-sans",
       "value": [
-        "IBM Plex Sans",
+        "Clear Sans",
         "ui-sans-serif",
         "system-ui",
         "sans-serif"
@@ -1225,7 +1195,7 @@
       "path": "fontSize.display",
       "cssVar": "--font-size-display",
       "value": "56px",
-      "description": "Sora 600 / 64"
+      "description": "Clear Sans 700 / 64"
     },
     {
       "path": "fontSize.h1",

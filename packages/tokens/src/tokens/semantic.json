@@ -3,61 +3,127 @@
     "$type": "color",
     "light": {
       "$description": "Shadcn-style semantic colours for the light theme (:root).",
-      "background": { "$value": "{color.paper}" },
-      "foreground": { "$value": "{color.ink}" },
-      "card": { "$value": "{color.paper}" },
-      "card-foreground": { "$value": "{color.ink}" },
-      "popover": { "$value": "#FFFFFF" },
-      "popover-foreground": { "$value": "{color.ink}" },
-      "primary": { "$value": "{color.ember}" },
-      "primary-foreground": {
-        "$value": "#FFFFFF",
-        "$description": "Large UI only; ember fails WCAG AA for small text on paper (3.74:1)."
+      "background": {
+        "$value": "{color.paper}"
       },
-      "secondary": { "$value": "{color.mist}" },
-      "secondary-foreground": { "$value": "{color.ink}" },
-      "muted-bg": { "$value": "{color.mist}" },
-      "muted-foreground": { "$value": "{color.muted}" },
-      "accent": { "$value": "{color.slate}" },
-      "accent-foreground": { "$value": "{color.paper}" },
-      "destructive": { "$value": "{color.danger}" },
-      "destructive-foreground": { "$value": "#FFFFFF" },
-      "border": { "$value": "#E6D9C8" },
-      "input": { "$value": "#E6D9C8" },
-      "ring": { "$value": "{color.ember}" },
-      "accent-drawit": { "$value": "{color.ember}" },
-      "accent-formit": { "$value": "{color.slate}" },
-      "accent-play": { "$value": "{color.play}" },
-      "accent-forest": { "$value": "{color.forest}" },
-      "accent-mineral": { "$value": "{color.mineral}" }
+      "foreground": {
+        "$value": "{color.ink}"
+      },
+      "card": {
+        "$value": "{color.white}"
+      },
+      "card-foreground": {
+        "$value": "{color.ink}"
+      },
+      "popover": {
+        "$value": "{color.white}"
+      },
+      "popover-foreground": {
+        "$value": "{color.ink}"
+      },
+      "primary": {
+        "$value": "{color.blue}"
+      },
+      "primary-foreground": {
+        "$value": "{color.black}",
+        "$description": "Black on brand blue is 8.21:1. White on blue fails (2.56:1)."
+      },
+      "secondary": {
+        "$value": "{color.mist}"
+      },
+      "secondary-foreground": {
+        "$value": "{color.ink}"
+      },
+      "muted-bg": {
+        "$value": "{color.mist}"
+      },
+      "muted-foreground": {
+        "$value": "{color.muted}"
+      },
+      "accent": {
+        "$value": "{color.blue-deep}",
+        "$description": "Links, selected and highlighted states on light."
+      },
+      "accent-foreground": {
+        "$value": "{color.white}"
+      },
+      "destructive": {
+        "$value": "{color.danger}"
+      },
+      "destructive-foreground": {
+        "$value": "{color.white}"
+      },
+      "border": {
+        "$value": "#DADADA"
+      },
+      "input": {
+        "$value": "#C4C2C2"
+      },
+      "ring": {
+        "$value": "{color.blue-deep}"
+      }
     },
     "dark": {
       "$description": "Semantic overrides for .dark and [data-theme=dark].",
-      "background": { "$value": "#17141C" },
-      "foreground": { "$value": "#FFF8F1" },
-      "card": { "$value": "#241F1C" },
-      "card-foreground": { "$value": "#FFF8F1" },
-      "popover": { "$value": "#241F1C" },
-      "popover-foreground": { "$value": "#FFF8F1" },
+      "background": {
+        "$value": "{color.ink}"
+      },
+      "foreground": {
+        "$value": "{color.paper}"
+      },
+      "card": {
+        "$value": "#121011",
+        "$description": "Panels sit darker than the ground, like the black tiles in the brand pattern."
+      },
+      "card-foreground": {
+        "$value": "{color.paper}"
+      },
+      "popover": {
+        "$value": "#332E2F"
+      },
+      "popover-foreground": {
+        "$value": "{color.paper}"
+      },
       "primary": {
-        "$value": "#F06A3A",
-        "$description": "Slightly lifted ember so filled buttons hold contrast on ink."
+        "$value": "{color.blue}"
       },
-      "primary-foreground": { "$value": "#17141C" },
-      "secondary": { "$value": "#3A3531" },
-      "secondary-foreground": { "$value": "#FFF8F1" },
-      "muted-bg": { "$value": "#241F1C" },
-      "muted-foreground": { "$value": "#A39484" },
+      "primary-foreground": {
+        "$value": "{color.black}"
+      },
+      "secondary": {
+        "$value": "#332E2F"
+      },
+      "secondary-foreground": {
+        "$value": "{color.paper}"
+      },
+      "muted-bg": {
+        "$value": "#332E2F"
+      },
+      "muted-foreground": {
+        "$value": "#B8B4B5"
+      },
       "accent": {
-        "$value": "#7FA0D4",
-        "$description": "Lifted slate for text/links on ink; fills may still use #2B4C7E."
+        "$value": "{color.blue}",
+        "$description": "Brand blue passes AA as text on charcoal (6.37:1)."
       },
-      "accent-foreground": { "$value": "#17141C" },
-      "destructive": { "$value": "#E0564A" },
-      "destructive-foreground": { "$value": "#17141C" },
-      "border": { "$value": "#3A3531" },
-      "input": { "$value": "#3A3531" },
-      "ring": { "$value": "#F06A3A" }
+      "accent-foreground": {
+        "$value": "{color.black}"
+      },
+      "destructive": {
+        "$value": "#FF6B6B"
+      },
+      "destructive-foreground": {
+        "$value": "{color.black}"
+      },
+      "border": {
+        "$value": "#454041"
+      },
+      "input": {
+        "$value": "#575354"
+      },
+      "ring": {
+        "$value": "{color.blue}"
+      }
     }
   }
 }

@@ -139,7 +139,7 @@ function main() {
   };
   const rootManifest = {
     name: "chamuka-design",
-    brand: "Daybreak",
+    brand: "Chamuka",
     repository: REPO_URL,
     packages: ["@chamuka/tokens", "@chamuka/ui", "@chamuka/icons"],
     registry: `${RAW}/registry.json`,

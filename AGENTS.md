@@ -1,6 +1,6 @@
 # Chamuka design system — agent guide
 
-This repository is **chamuka-labs/chamuka-design** (Daybreak), brand infrastructure for Chamuka Labs — not a product. Consume this pack from lab apps; do not invent a parallel palette, type ramp, or component set.
+This repository is **chamuka-labs/chamuka-design**, brand infrastructure for Chamuka Labs, not a product. Consume this pack from lab apps; do not invent a parallel palette, type ramp, or component set.
 
 **Chamuka Labs is an applied AI lab: we ship AI-native products, put research into practice, and build tools for AI agents.**
 
@@ -38,7 +38,7 @@ Components are styled with Tailwind utility classes (`bg-primary`, `text-muted-f
 @source "../node_modules/@chamuka/ui/dist/**/*.js";
 ```
 
-`theme.css` maps `--primary` onto `--color-primary` so `bg-primary` / `text-muted-foreground` resolve. Core `--muted` is Daybreak muted **ink**. The muted **surface** is `--muted-bg`; Tailwind `muted` uses that.
+`theme.css` maps `--primary` onto `--color-primary` so `bg-primary` / `text-muted-foreground` resolve. Core `--muted` is the muted **text** colour. The muted **surface** is `--muted-bg`; Tailwind `muted` uses that.
 
 If you cannot `@source` the package, import the compiled fallback instead of scanning:
 
@@ -113,11 +113,11 @@ import { ThemeProvider, ToastProvider, TooltipProvider } from "@chamuka/ui";
 </ThemeProvider>
 ```
 
-Light tokens sit on `:root`. Dark overrides apply to `.dark` and `[data-theme="dark"]`. Ember `#E24E1B` on paper is 3.74:1 — AA **large** only. Do not use ember for small body text.
+Light tokens sit on `:root`. Dark overrides apply to `.dark` and `[data-theme="dark"]`. Text on brand blue or green is always **black**, never white. On light grounds use `--accent` (`#006A94`) for links and small coloured text: brand blue and green fail there.
 
 ## Brand
 
-Logo masters live in `/brand`. The Daybreak v2 web spec (dark and light themes, no shadows, hairline borders) is in `brand/daybreak-v2/SPEC.md`. The packages still ship v1 tokens until the migration lands. In product UI use `@chamuka/icons` (`Mark`, `LockupHorizontal`, …). Do not recolour the sun, horizon, or gold bar. Product chrome icons: Lucide, 1.5–2px, `currentColor`.
+Logo masters live in `/brand`. The rules are in `brand/README.md`. Packages, brand files and the website share one token set. In product UI use `@chamuka/icons` (`Mark`, `LockupHorizontal`, …). Do not recolour the mark, do not use the wordmark without the icon, and do not add an Aller font file to this public repository (it is commercial; the wordmark ships as outlines). Product chrome icons: Lucide, 1.5–2px, `currentColor`.
 
 ## Commands
 
@@ -125,6 +125,7 @@ Logo masters live in `/brand`. The Daybreak v2 web spec (dark and light themes, 
 pnpm install
 pnpm build
 pnpm test
+pnpm sync:tokens      # copies built tokens.css to brand/; a test checks they match
 pnpm generate:agent   # regenerates manifest.json + registry/; CI checks git diff --exit-code
 pnpm --filter @chamuka/docs dev
 ```

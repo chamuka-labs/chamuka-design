@@ -1,6 +1,6 @@
 # `@chamuka/ui`
 
-React 19 components for Chamuka products. **Look:** Tailwind utilities + `cva` + Daybreak tokens. **Behaviour:** [UI SDK](https://github.com/vercel-labs/ui) (`@ui-sdk/react` / `@ui-sdk/core` 0.1.0-beta.2) for interactive components, wrapped so public props stay stable.
+React 19 components for Chamuka products. **Look:** Tailwind utilities + `cva` + `@chamuka/tokens`. **Behaviour:** [UI SDK](https://github.com/vercel-labs/ui) (`@ui-sdk/react` / `@ui-sdk/core` 0.1.0-beta.2) for interactive components, wrapped so public props stay stable.
 
 Light and dark via `ThemeProvider` (`class="dark"` and `data-theme`).
 

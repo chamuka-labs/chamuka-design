@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping with Daybreak, the brand and UI system for [Chamuka Labs](https://chamuka.ai).
+Thanks for helping with the brand and UI system for [Chamuka Labs](https://chamuka.ai).
 
 Please read the [Code of Conduct](./CODE_OF_CONDUCT.md). By participating, you agree to follow it.
 
@@ -34,6 +34,7 @@ Agents: start at [`AGENTS.md`](./AGENTS.md) and [`llms.txt`](./llms.txt).
 | `pnpm test` | Vitest (axe + keyboard on UI) |
 | `pnpm generate:agent` | Rewrite `manifest.json` and `registry/` from `packages/ui/src/catalog.ts` |
 | `pnpm build-storybook` | Static Storybook |
+| `pnpm sync:tokens` | Copy the built `tokens.css` to `brand/` |
 | `pnpm changeset` | Record a version bump for `@chamuka/*` |
 
 CI on pull requests runs build, lint, typecheck, test, `generate:agent` (must be a no-op diff), and Storybook.
@@ -67,9 +68,9 @@ npx skills add vercel-labs/ui --skill ui-sdk
 
 ## Brand assets
 
-Logo masters live in `/brand`. Do not recolour the sun, horizon, or gold bar. Marks and names are covered by [`TRADEMARKS.md`](./TRADEMARKS.md): forks must rebrand.
+Logo masters live in `/brand`. Do not recolour or redraw the mark. Marks and names are covered by [`TRADEMARKS.md`](./TRADEMARKS.md): forks must rebrand.
 
-If the palette changes, update both `packages/tokens/src/tokens` and `brand/scripts` `PALETTE`.
+Every file in `brand/svg`, `brand/png`, `brand/patterns`, `brand/print/templates` and `templates` is generated. Edit `brand/scripts/build.py` or `brand/source/logo.json`, then run `python brand/scripts/build.py`. If the palette changes, edit `packages/tokens/src/tokens`, then run `pnpm build`, `pnpm sync:tokens` and the brand script.
 
 ## Pull request checklist
 
@@ -79,4 +80,4 @@ If the palette changes, update both `packages/tokens/src/tokens` and `brand/scri
 - [ ] Axe (and keyboard, if interactive) coverage added
 - [ ] Changeset included when a published package changes
 - [ ] Public props stay Chamuka-shaped (do not re-export UI SDK types)
-- [ ] Copy follows [`brand/docs/voice.md`](./brand/docs/voice.md) — no lab tagline; “From thoughts to form” is DrawIt only
+- [ ] Copy follows [`brand/docs/voice.md`](./brand/docs/voice.md) — no new lab taglines; “From thoughts to form” is DrawIt only

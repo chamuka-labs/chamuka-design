@@ -32,8 +32,8 @@ function extractBlock(css: string, header: RegExp): string {
   throw new Error("Unclosed block");
 }
 
-describe("generated tokens.css vs original brand snapshot", () => {
-  const original = readFileSync(join(ROOT, "fixtures/original-tokens.css"), "utf8");
+describe("generated tokens.css vs the brand/tokens.css snapshot", () => {
+  const original = readFileSync(join(ROOT, "../../brand/tokens.css"), "utf8");
   const generated = readFileSync(join(ROOT, "dist/tokens.css"), "utf8");
 
   it("preserves every :root custom property value", () => {
@@ -46,7 +46,7 @@ describe("generated tokens.css vs original brand snapshot", () => {
   });
 
   it("preserves every .dark custom property value", () => {
-    const fromOriginal = parseCustomProperties(extractBlock(original, /\.dark\s*\{/));
+    const fromOriginal = parseCustomProperties(extractBlock(original, /\.dark\s*,\s*\[data-theme=["']dark["']\]\s*\{/));
     const fromGenerated = parseCustomProperties(
       extractBlock(generated, /\.dark\s*,\s*\[data-theme=["']dark["']\]\s*\{/),
     );
@@ -63,5 +63,15 @@ describe("generated tokens.css vs original brand snapshot", () => {
     for (const [name, value] of fromOriginal) {
       expect(fromGenerated.get(name), name).toBe(value);
     }
+  });
+});
+
+describe("generated theme.css", () => {
+  it("maps theme colours inline, so a nested .dark element changes them", () => {
+    const theme = readFileSync(join(ROOT, "dist/theme.css"), "utf8");
+    const inline = parseCustomProperties(extractBlock(theme, /@theme inline\s*\{/));
+    expect(inline.get("--color-background")).toBe("var(--background)");
+    expect(inline.get("--color-primary")).toBe("var(--primary)");
+    expect(inline.get("--color-muted")).toBe("var(--muted-bg)");
   });
 });
