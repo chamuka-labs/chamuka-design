@@ -1,13 +1,8 @@
 import type { Preview } from "@storybook/react";
 import { ThemeProvider, ToastProvider, TooltipProvider } from "@chamuka/ui";
-import "@chamuka/tokens/tokens.css";
-import "@chamuka/tokens/theme.css";
-import "@fontsource/sora/500.css";
-import "@fontsource/sora/600.css";
-import "@fontsource/sora/700.css";
-import "@fontsource/ibm-plex-sans/400.css";
-import "@fontsource/ibm-plex-sans/500.css";
-import "@fontsource/ibm-plex-sans/600.css";
+import "@fontsource/clear-sans/400.css";
+import "@fontsource/clear-sans/500.css";
+import "@fontsource/clear-sans/700.css";
 import "@fontsource/ibm-plex-mono/400.css";
 import "@fontsource/ibm-plex-mono/500.css";
 import { createElement } from "react";
@@ -16,7 +11,7 @@ import "./preview.css";
 const preview: Preview = {
   globalTypes: {
     theme: {
-      description: "Daybreak colour mode",
+      description: "Colour mode",
       defaultValue: "light",
       toolbar: {
         title: "Theme",
@@ -34,6 +29,7 @@ const preview: Preview = {
         {
           defaultTheme: context.globals.theme === "dark" ? "dark" : "light",
           key: String(context.globals.theme ?? "light"),
+          className: "min-h-screen p-6",
         },
         createElement(
           ToastProvider,
@@ -43,6 +39,7 @@ const preview: Preview = {
       ),
   ],
   parameters: {
+    layout: "fullscreen",
     controls: { matchers: { color: /(background|color)$/i } },
     backgrounds: { disable: true },
     options: {

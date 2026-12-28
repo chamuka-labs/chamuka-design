@@ -21,7 +21,7 @@ function Swatch({ name, hex }: { name: string; hex: string }) {
 export const Core: StoryObj = {
   render: () => (
     <div className="sb-swatch-grid">
-      {(["ember", "gold", "slate", "paper", "mist", "ink", "muted"] as const).map((name) => (
+      {(["blue", "green", "black", "ink", "paper", "mist", "muted", "blueDeep", "greenDeep"] as const).map((name) => (
         <Swatch key={name} name={name} hex={color[name]} />
       ))}
     </div>
@@ -31,11 +31,9 @@ export const Core: StoryObj = {
 export const Semantic: StoryObj = {
   render: () => (
     <div className="sb-swatch-grid">
-      {(["success", "warning", "danger", "info", "play", "forest", "mineral"] as const).map(
-        (name) => (
-          <Swatch key={name} name={name} hex={color[name]} />
-        ),
-      )}
+      {(["success", "warning", "danger", "info"] as const).map((name) => (
+        <Swatch key={name} name={name} hex={color[name]} />
+      ))}
     </div>
   ),
 };
@@ -53,11 +51,19 @@ export const NeutralRamp: StoryObj = {
 export const LightTheme: StoryObj = {
   render: () => (
     <div className="sb-swatch-grid">
-      {Object.entries(semantic.light)
-        .filter(([key]) => key !== "productAccent")
-        .map(([name, hex]) => (
-          <Swatch key={name} name={name} hex={String(hex)} />
-        ))}
+      {Object.entries(semantic.light).map(([name, hex]) => (
+        <Swatch key={name} name={name} hex={hex} />
+      ))}
+    </div>
+  ),
+};
+
+export const DarkTheme: StoryObj = {
+  render: () => (
+    <div className="sb-swatch-grid">
+      {Object.entries(semantic.dark).map(([name, hex]) => (
+        <Swatch key={name} name={name} hex={hex} />
+      ))}
     </div>
   ),
 };

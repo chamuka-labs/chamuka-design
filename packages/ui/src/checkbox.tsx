@@ -45,7 +45,7 @@ export function Checkbox({
       }
       className={cn(
         "peer size-4 shrink-0 rounded-sm border border-input bg-background",
-        "data-checked:border-primary data-checked:bg-primary data-checked:text-primary-foreground",
+        "data-checked:border-accent data-checked:bg-primary data-checked:text-primary-foreground",
         "motion-reduce:transition-none",
         focusRing,
         disabledControl,

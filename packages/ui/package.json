@@ -2,7 +2,7 @@
   "name": "@chamuka/ui",
   "version": "0.1.0",
   "type": "module",
-  "description": "Daybreak React components for Chamuka Labs products.",
+  "description": "Chamuka React components for Chamuka Labs products.",
   "license": "Apache-2.0",
   "homepage": "https://github.com/chamuka-labs/chamuka-design/tree/main/packages/ui",
   "repository": {

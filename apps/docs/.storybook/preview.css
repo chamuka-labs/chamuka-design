@@ -1,4 +1,6 @@
 @import "tailwindcss";
+@import "@chamuka/tokens/tokens.css";
+@import "@chamuka/tokens/theme.css";
 @source "../../../packages/ui/src/**/*.{ts,tsx}";
 @source "../**/*.{ts,tsx}";
 
@@ -10,20 +12,20 @@ body,
 
 body {
   margin: 0;
-  background: var(--background, #fff8f1);
-  color: var(--foreground, #17141c);
+  background: var(--background, #f9f9f9);
+  color: var(--foreground, #231f20);
 }
 
 .sb-guide {
   max-width: 44rem;
-  font-family: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  font-family: "Clear Sans", ui-sans-serif, system-ui, sans-serif;
   line-height: 1.5;
 }
 
 .sb-guide h1,
 .sb-guide h2,
 .sb-guide h3 {
-  font-family: Sora, ui-sans-serif, system-ui, sans-serif;
+  font-family: "Clear Sans", ui-sans-serif, system-ui, sans-serif;
 }
 
 .sb-swatch-grid {

@@ -14,7 +14,7 @@ export const Link = forwardRef<HTMLAnchorElement, LinkProps>(
       <Comp
         ref={ref}
         className={cn(
-          "font-medium text-primary underline-offset-4 hover:underline",
+          "font-medium text-accent underline-offset-4 hover:underline",
           "motion-reduce:transition-none",
           focusRing,
           className,

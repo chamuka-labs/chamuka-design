@@ -1,6 +1,6 @@
 # `@chamuka/ui`
 
-React 19 components. **Look** is Tailwind + `cva` + Daybreak tokens. **Behaviour** for interactive components is UI SDK (`@ui-sdk/react` / `@ui-sdk/core` **0.1.0-beta.2**), wrapped so public props stay Chamuka-shaped.
+React 19 components. **Look** is Tailwind + `cva` + `@chamuka/tokens`. **Behaviour** for interactive components is UI SDK (`@ui-sdk/react` / `@ui-sdk/core` **0.1.0-beta.2**), wrapped so public props stay Chamuka-shaped.
 
 Source of truth for the inventory: [`src/catalog.ts`](./src/catalog.ts) (generated into `/manifest.json` and `/registry`).
 

@@ -39,7 +39,7 @@ export function Switch({
       }
       className={cn(
         "peer relative inline-flex h-6 w-[44px] shrink-0 cursor-pointer items-center rounded-full border border-transparent bg-input",
-        "data-checked:bg-primary",
+        "data-checked:bg-accent",
         "motion-reduce:transition-none",
         focusRing,
         disabledControl,

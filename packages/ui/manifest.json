@@ -13,7 +13,7 @@
         "from": "@chamuka/ui"
       },
       "file": "packages/ui/src/button.tsx",
-      "description": "Primary action control. Ember fill; 16px default so ember-on-paper meets AA large.",
+      "description": "Primary action control. Brand blue fill with black text (8.21:1).",
       "behaviour": "plain",
       "behaviourReason": "Presentational. Uses Radix Slot only for asChild.",
       "variants": {
@@ -35,7 +35,7 @@
         ]
       },
       "props": [],
-      "a11y": "Focus-visible ring. Disabled is pointer-events-none + opacity. Ember labels stay at 14px minimum, medium weight.",
+      "a11y": "Focus-visible ring. Disabled is pointer-events-none + opacity. Labels are black on blue, never white.",
       "example": "<Button>Save</Button>",
       "registry": "https://raw.githubusercontent.com/chamuka-labs/chamuka-design/main/registry/button.json"
     },
@@ -68,7 +68,7 @@
         "from": "@chamuka/ui"
       },
       "file": "packages/ui/src/link.tsx",
-      "description": "Text link in primary (ember).",
+      "description": "Text link in accent: deep blue on light, brand blue on dark.",
       "behaviour": "plain",
       "behaviourReason": "Presentational.",
       "variants": {},
@@ -147,7 +147,7 @@
         "from": "@chamuka/ui"
       },
       "file": "packages/ui/src/checkbox.tsx",
-      "description": "Boolean choice with a Daybreak check indicator.",
+      "description": "Boolean choice with a check indicator.",
       "behaviour": "ui-sdk",
       "behaviourReason": "Keyboard, mixed state, and form input come from @ui-sdk/react/checkbox.",
       "variants": {},

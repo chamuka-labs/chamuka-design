@@ -6,8 +6,8 @@
  * export default { presets: [chamuka], content: ["./src/**\/*.{ts,tsx}", "./node_modules/@chamuka/ui/dist/**\/*.js"] };
  * ```
  */
-const fontDisplay = ["Sora", "ui-sans-serif", "system-ui", "sans-serif"];
-const fontSans = ["IBM Plex Sans", "ui-sans-serif", "system-ui", "sans-serif"];
+const fontDisplay = ["Clear Sans", "ui-sans-serif", "system-ui", "sans-serif"];
+const fontSans = ["Clear Sans", "ui-sans-serif", "system-ui", "sans-serif"];
 const fontMono = ["IBM Plex Mono", "ui-monospace", "monospace"];
 
 const preset = {
@@ -15,31 +15,31 @@ const preset = {
   theme: {
     extend: {
       colors: {
-        ember: "#E24E1B",
-        gold: "#E6B422",
-        slate: "#2B4C7E",
-        paper: "#FFF8F1",
-        mist: "#F3EBE0",
-        ink: "#17141C",
-        success: "#1F8A5B",
-        warning: "#E0A100",
-        danger: "#C5362B",
-        info: "#2B4C7E",
-        play: "#D9487A",
-        forest: "#2F6B4F",
-        mineral: "#1F7A6B",
+        blue: "#00ADEE",
+        green: "#22FF37",
+        black: "#000000",
+        white: "#FFFFFF",
+        ink: "#231F20",
+        paper: "#F9F9F9",
+        mist: "#ECECEC",
+        "blue-deep": "#006A94",
+        "green-deep": "#0A7A18",
+        success: "#0A7A18",
+        warning: "#FFB020",
+        danger: "#C8141E",
+        info: "#006A94",
         neutral: {
-          50: "#FBF7F2",
-          100: "#F3EBE0",
-          200: "#E6D9C8",
-          300: "#D0C0AA",
-          400: "#B3A28A",
-          500: "#8F8170",
-          600: "#6B645C",
-          700: "#524C46",
-          800: "#3A3531",
-          900: "#241F1C",
-          950: "#17141C",
+          50: "#F9F9F9",
+          100: "#ECECEC",
+          200: "#DADADA",
+          300: "#C4C2C2",
+          400: "#A5A1A2",
+          500: "#7D7879",
+          600: "#575756",
+          700: "#454041",
+          800: "#332E2F",
+          900: "#231F20",
+          950: "#121011",
         },
         background: "var(--background)",
         foreground: "var(--foreground)",
@@ -98,9 +98,9 @@ const preset = {
         xl: "20px",
       },
       boxShadow: {
-        sm: "0 1px 2px rgb(23 20 28 / 0.06)",
-        md: "0 8px 20px rgb(23 20 28 / 0.08)",
-        lg: "0 18px 40px rgb(23 20 28 / 0.12)",
+        sm: "0 1px 2px rgb(35 31 32 / 0.08)",
+        md: "0 8px 20px rgb(35 31 32 / 0.12)",
+        lg: "0 18px 40px rgb(35 31 32 / 0.18)",
       },
       transitionDuration: {
         fast: "150ms",

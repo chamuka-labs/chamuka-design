@@ -4,4 +4,4 @@
 "@chamuka/icons": minor
 ---
 
-Introduce the Daybreak design-system packages: tokens, UI components, and generated brand icons.
+Introduce the design-system packages: tokens, UI components, and generated brand icons.

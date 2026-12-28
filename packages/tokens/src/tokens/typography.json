@@ -2,10 +2,10 @@
   "font": {
     "$type": "fontFamily",
     "display": {
-      "$value": ["Sora", "ui-sans-serif", "system-ui", "sans-serif"]
+      "$value": ["Clear Sans", "ui-sans-serif", "system-ui", "sans-serif"]
     },
     "sans": {
-      "$value": ["IBM Plex Sans", "ui-sans-serif", "system-ui", "sans-serif"]
+      "$value": ["Clear Sans", "ui-sans-serif", "system-ui", "sans-serif"]
     },
     "mono": {
       "$value": ["IBM Plex Mono", "ui-monospace", "monospace"]
@@ -20,7 +20,7 @@
   },
   "fontSize": {
     "$type": "dimension",
-    "display": { "$value": "56px", "$description": "Sora 600 / 64" },
+    "display": { "$value": "56px", "$description": "Clear Sans 700 / 64" },
     "h1": { "$value": "40px" },
     "h2": { "$value": "32px" },
     "h3": { "$value": "24px" },

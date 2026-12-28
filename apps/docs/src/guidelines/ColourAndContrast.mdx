@@ -4,10 +4,10 @@ import { Meta } from "@storybook/blocks";
 
 # Colour and contrast
 
-Ember `#E24E1B` is the master primary. It **fails WCAG AA** for small text on paper (3.74:1) and passes AA large. Use it for buttons, marks, and display — not body copy. Button labels are 16px (14px minimum, medium weight).
+Brand blue `#00ADEE` and brand green `#22FF37` are bright. **Put black text on them, never white.** Black on blue is 8.21:1 and black on green is 15.43:1. White on blue is 2.56:1 and fails.
 
-Ink on paper is 17.30 AAA. Slate on paper is 8.18 AAA. Muted on paper is 5.54 AA. Gold on paper fails; gold on ink is 9.47 AAA. Success on paper is 4.12 — large text / icons only.
+On light grounds, blue and green also fail as small text (2.43:1 and 1.29:1). Links and small coloured text use `--blue-deep` `#006A94` (5.72:1) and `--green-deep` `#0A7A18` (5.24:1). On charcoal the true brand colours pass: blue 6.37:1, green 11.97:1.
 
-Dark theme sits on ink. Primary lifts to `#F06A3A`. Accent (links) lifts to `#7FA0D4`. Filled slate may still use `#2B4C7E`.
+Charcoal `#231F20` is the dark ground. Panels sit darker than the ground (`#121011`), like the black tiles in the brand pattern. Popovers and secondary fills sit lighter (`#332E2F`).
 
-Do not invent campaign palettes. Product accents (coral, forest, mineral, ember, slate) colour the name, the app-icon field, and selected controls — never the sun.
+There are two brand colours. Products do not get their own, and neither do campaigns.

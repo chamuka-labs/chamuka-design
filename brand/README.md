@@ -1,88 +1,59 @@
-# Chamuka Labs brand system (Daybreak)
+# Chamuka brand
+
+Chamuka uses the identity created for MTS (Magezi Tech Solutions), adopted in full in December 2026 with the name changed. It replaces Daybreak. The old files are in git history.
 
 **Chamuka Labs is an applied AI lab: we ship AI-native products, put research into practice, and build tools for AI agents.**
 
-Daybreak is **brand infrastructure** for that lab — not a product. The lab is the master brand. **DrawIt**, FormIt, Play, Waypoint, Vmette and others are experiments or infrastructure, not launched products. DrawIt is an experiment under agent and human interaction.
+## The logo
 
-This folder holds logo masters, colour documentation, print files, and the Python generators. Screen tokens for product UI live in [`@chamuka/tokens`](../packages/tokens); this folder keeps a regenerated snapshot at `tokens.css` for brand QA.
+An icon and a wordmark, always together. The icon may stand alone; the wordmark may not.
 
-Website: [chamuka.ai](https://chamuka.ai). Email uses the `@chamuka.ai` domain; `name@chamuka.ai` in templates is a **placeholder** for a person’s address, not a real inbox. Product sites follow the pattern `drawit.chamuka.ai` and `formit.chamuka.ai` (examples). Do not invent social handles — leave them as placeholders until they are confirmed.
+- **Icon.** A pyramid of ten bars: six blue above, four green at the base. It stands for technology and community, and for serving the people at the bottom of the pyramid first.
+- **Wordmark.** “chamuka”, lowercase, Aller Bold as outlines.
 
-**“From thoughts to form” is DrawIt’s line.** Do not put it on lab, org, or Daybreak surfaces.
+| Ground | Horizontal | Stacked |
+|---|---|---|
+| White or light | `svg/lockup-horizontal.svg` | `svg/lockup-stacked.svg` |
+| Charcoal, black, dark photo | `svg/lockup-horizontal-on-dark.svg` | `svg/lockup-stacked-on-dark.svg` |
+| One ink, dark | `svg/lockup-horizontal-mono-dark.svg` | `svg/lockup-stacked-mono-dark.svg` |
+| One ink, light | `svg/lockup-horizontal-mono-light.svg` | `svg/lockup-stacked-mono-light.svg` |
 
-Brand assets (names, logos, lockups, wordmarks) are covered by [`TRADEMARKS.md`](../TRADEMARKS.md). The code and tokens are Apache 2.0; the marks are not licensed for others to use as their own brand. Forks must rebrand.
+- **Products.** The name follows in Clear Sans Regular, same black or white as the wordmark: `svg/lockup-drawit.svg` and `svg/lockup-drawit-on-dark.svg`. The same pattern covers FormIt, Play, Waypoint and Vmette.
+- **App icons.** The mark on one of the approved plates: charcoal, white, black, blue or green. On blue and green the mark is all black.
+- **Clear space.** 0.31 of the icon height on every side (`svg/clear-space.svg`).
+- **Minimum size.** Horizontal 44 mm or 160 px wide. Stacked 37 mm or 135 px wide. Icon 8 mm or 16 px tall (`svg/min-sizes.svg`).
+- **Don’ts.** `svg/donts.svg`: no capitals, no other typeface, no stretching, no outlines, no single brand colour, no swapped colours. All black and all white are the only one-colour versions.
+
+## The pattern
+
+`patterns/communities-tile.svg` is a black tile with one rounded corner and two pairs of overlapping circles. `patterns/communities-cluster.svg` is the arrangement of five. Use it large and let it run off an edge. One cluster per layout.
 
 ## Folder map
 
 ```
 brand/
-├── README.md                 This file
-├── docs/                     Colour, type, and voice
-├── tokens.css                Regenerated screen snapshot (apps should use @chamuka/tokens)
-├── daybreak-v2/              Daybreak v2 web spec: SPEC.md, tokens.css (dark + light), Archivo font, diagram generator
-├── colors.json               Hex, RGB, HSL, contrast, and print notes
-├── scripts/                  _build.py, _templates.py, _surfaces.py
-├── svg/                      Logo and lockup SVG masters (outlined type)
-├── png/                      Raster previews of the logo masters
-├── mockups/                  Product UI photo mockups
-└── print/
-    ├── README.md             CMYK, Pantone method, sizes, bleed, apparel
-    ├── svg/                  One-ink and knockout constructions
-    ├── png/                  Print preview rasters
-    ├── templates/            Business card, sticker sheet, A2 poster, roll-up
-    └── mockups/              Apparel, mug/tote, cards, event banner photos
+├── source/logo.json    Logo geometry. The one place the shapes are defined
+├── scripts/build.py    Generates everything below, and /templates
+├── svg/  png/          Logos, app icons, favicons, rule sheets
+├── patterns/           Communities tile and cluster
+├── print/              Business card, A2 poster, roll-up, sticker sheet
+├── fonts/              Clear Sans (Apache-2.0)
+├── docs/               Colour, type, voice
+├── colors.json         Hex, RGB, CMYK, contrast
+└── tokens.css          Snapshot of @chamuka/tokens
 ```
 
-Digital surface templates (GitHub, OG, slides, email, web) live at [`/templates`](../templates) so they sit beside the product design system rather than inside the print pack.
-
-Start from the SVGs, not the PNGs, for any production use. PNG previews are for checking, not for print.
-
-## Daybreak v2 (web)
-
-[`daybreak-v2/`](./daybreak-v2) is the second generation of the visual language. It's dark-first with a light "paper" theme, uses ember #E24E1B as the only accent, Archivo condensed for display, and IBM Plex for body and labels. It has no shadows and uses only uniform hairline borders. The rationale, palette with contrast ratios, type, components and do's and don'ts are in [`daybreak-v2/SPEC.md`](./daybreak-v2/SPEC.md). [chamuka-labs.github.io](https://chamuka-labs.github.io/) runs on it.
-
-`@chamuka/tokens` and `@chamuka/ui` still ship v1 values. Moving the packages to v2 is a follow-up.
-
-## How to use the logos
-
-- **Master lockup (default):** `svg/lockup-horizontal.svg`. Stacked: `svg/lockup-stacked.svg`. Mark alone: `svg/mark.svg`.
-- **Small / embroidery / screen print:** `svg/mark-simple.svg` (horizon removed, bar thickened). Use the full mark at 24 px tall and above on screen, and at 10 mm tall and above in print. Below that, or whenever the horizon would print thinner than 0.3 mm, switch to the simple mark. Favicons at 16 and 32 px already use it.
-- **Minimum horizontal lockup:** 120 px wide on screen, 32 mm wide in print.
-- **Clear space:** one sun radius on every side (half the disc diameter), equal to 0.36 × the optical mark height (disc top to gold-bar bottom).
-- **Colourways:** colour on cream, knockout on ember or slate, and mono ink / light plates are in `svg/` and `png/`.
-- **Lab / org:** the master lockup (`svg/lockup-horizontal.svg`).
-- **DrawIt surfaces:** Chamuka + DrawIt (`svg/lockup-drawit.svg`), ember `#E24E1B`. The Name is IBM Plex Sans Medium, in the product accent, at 0.72 of the wordmark size. Do not recolour the sun, horizon, or gold bar. Do not drop “Chamuka” from the lockup. Product icons are the mark knocked out on a 22% rounded square in the accent; at 16 / 32 px use the simple mark. Other Chamuka + Name lockups in this folder (FormIt, Play, Waypoint, Vmette) are worked examples for experiments or infrastructure — do not present those names as launched products.
-- **Don’ts:** see `svg/donts.svg` — do not stretch, rotate, recolour the sun, drop the bar or horizon, outline the mark, add a drop shadow, or place it on a busy photograph without a solid plate.
-- Wordmark outlines are Sora SemiBold, so printers do not need the font.
-
-DrawIt is an experiment under agent and human interaction. FormIt, Play, Waypoint, and Vmette in this pack are worked examples of the sub-brand pattern for experiments or infrastructure, not a closed list and not launched products.
-
-In product UI, prefer the React components in [`@chamuka/icons`](../packages/icons) over inlining these SVGs.
-
-## Colour, type, and voice
-
-See [docs/colour.md](docs/colour.md), [docs/type.md](docs/type.md), and [docs/voice.md](docs/voice.md). Ember `#E24E1B` is the master primary, but it is not body text (3.74:1 on paper — fails WCAG AA for small text, passes AA large). Ink, slate, and muted carry the reading. Gold is a highlight, never a paragraph colour on paper, and never a product accent.
+Start from the SVGs. The PNGs are previews.
 
 ## Regenerating
 
-From the repository root, with the brand Python environment (font files, cairosvg, uharfbuzz, fontTools, Pillow):
-
 ```bash
-python brand/scripts/_build.py
-python brand/scripts/_templates.py
-python brand/scripts/_surfaces.py
+pip install fonttools brotli uharfbuzz cairosvg
+python brand/scripts/build.py
 ```
 
-`_build.py` writes logo masters, rasters, and `colors.json` under `brand/`. `_templates.py` writes print templates, `brand/tokens.css`, and `brand/print/README.md`. `_surfaces.py` writes digital surfaces under `/templates` and extra product lockups under `brand/svg`. Domain, site URL, and the email placeholder are constants in `_build.py` (`SITE_HOST`, `SITE_URL`, `EMAIL_PLACEHOLDER`). These scripts do not overwrite the root README.
-
-If the Daybreak palette changes, update both the Python `PALETTE` and the DTCG JSON in `packages/tokens` so brand files and `@chamuka/tokens` stay aligned.
-
-## Print colour caveats
-
-Physical items use the same mark and palette. One-ink, knockout, and simple (no-horizon) constructions are in `print/svg/`. See `print/README.md` for CMYK method, Pantone nearest-match notes, sizes, bleed, and apparel.
-
-**Print colour is a starting point, not a contract.** Never treat Pantone numbers as official equivalents.
+Colours are read from `packages/tokens/src/tokens/color.json`. In product UI, use [`@chamuka/icons`](../packages/icons) instead of inlining SVGs.
 
 ## Licence and trademarks
 
-Code, tokens, components, and templates in this repository are [Apache License 2.0](../LICENSE). Names and Daybreak logos are not: see [`TRADEMARKS.md`](../TRADEMARKS.md).
+Code, tokens and templates are [Apache License 2.0](../LICENSE). Names and logos are not: see [`TRADEMARKS.md`](../TRADEMARKS.md). “From thoughts to form” is DrawIt’s line only.

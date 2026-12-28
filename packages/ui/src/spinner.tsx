@@ -6,7 +6,7 @@ export const Spinner = forwardRef<HTMLSpanElement, HTMLAttributes<HTMLSpanElemen
     <span
       ref={ref}
       className={cn(
-        "inline-block size-5 animate-spin rounded-full border-2 border-border border-t-primary motion-reduce:animate-none",
+        "inline-block size-5 animate-spin rounded-full border-2 border-border border-t-accent motion-reduce:animate-none",
         className,
       )}
       role="status"
